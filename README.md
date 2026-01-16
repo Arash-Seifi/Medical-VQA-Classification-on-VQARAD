@@ -1,1 +1,2 @@
-# Medical-VQA-Classification-on-VQARAD
+# Medical-VQA-Comparison: CNN-LSTM vs. CLIP
+This project evaluates two AI architectures—a joint-trained CNN-LSTM and a multimodal CLIP model—to perform Medical Visual Question Answering (Med-VQA) on chest X-ray images. Utilizing the VQA-RAD dataset, the study focuses on both open-ended and close-ended questions to develop tools that assist radiologists in prioritizing cases and reducing diagnostic errors. By benchmarking these models on a filtered subset of 477 chest-related samples (80/20 split), this research investigates whether specialized joint training or large-scale pre-trained multimodal embeddings are more effective for clinical decision support in data-constrained medical environments.
